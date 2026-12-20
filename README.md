@@ -9,10 +9,11 @@ for example as a working student.
 
 🎮 **Personal project: Nintendo Console Sales Analysis:** I analyze official
 Nintendo sales figures (Wii, Wii U, Switch, Switch 2) using Python, pandas and matplotlib.
-I built the dataset myself from Nintendo's investor relations data,
-calculated the ratio of software to hardware sales, compared best-selling games
-and analyzed Switch 2 sales per quarter. I also document the limitations of the comparison.
-Next, I will compare the consoles over the same number of quarters after launch.
+I built the dataset myself from Nintendo's investor relations data and checked every
+value against the original reports in a source log. I compared the first six quarters
+of the Switch 2 and the Switch: after six quarters, the Switch 2 reached 26.35 million
+units, compared to 19.67 million for the Switch. I also analyzed software-to-hardware
+ratios and best-selling games, and I document the limitations of each comparison.
 
 → [Repository](https://github.com/Melissakasterin/nintendo-data-analysis)
 
